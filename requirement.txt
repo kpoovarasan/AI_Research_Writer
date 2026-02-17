@@ -1,0 +1,13 @@
+crewai 
+crewai-tools
+flask
+chromadb
+sentence-transformers
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-groq
+pypdf
+torch
+langchain_google_genai

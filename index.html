@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Research Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Research Writer</h1>
+
+        <form method="POST">
+            <input type="text" name="topic" placeholder="Enter topic" required>
+            <button type="submit">Generate</button>
+        </form>
+
+        {% if result %}
+        <div class="output">
+            {{ result|safe }}
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
